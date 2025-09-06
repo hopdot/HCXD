@@ -13,7 +13,7 @@
   "dependencies": {
     "@tailwindcss/vite": "^4.0.13",
     "@wix/astro": "^0.2.9",
-    "astro": "^5.4.3",
+    "astro": "^5.13.1",
     "tailwindcss": "^4.0.13"
   },
   "devDependencies": {

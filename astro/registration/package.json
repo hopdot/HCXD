@@ -15,7 +15,7 @@
     "@wix/astro": "^0.2.9",
     "@wix/forms": "^1.0.0",
     "@wix/sdk": "^1.14.2",
-    "astro": "^5.4.3",
+    "astro": "^5.13.1",
     "tailwindcss": "^4.1.4"
   },
   "devDependencies": {
